@@ -3,7 +3,7 @@
 
   JuqBawx.register({
     id: 'winamp-classic-oscilloscope',
-    name: 'Winamp Classic Oscilloscope',
+    name: 'Classic Oscilloscope',
     categories: ['winamp', 'retro'],
     tuning: { sensitivity: 0.88, glow: 0.72, trail: 0.76, beat: 0.92 },
     draw(fx, t) {

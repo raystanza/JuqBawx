@@ -3,7 +3,7 @@
 
   JuqBawx.register({
     id: 'winamp-dot-scope',
-    name: 'Winamp Dot Scope',
+    name: 'Dot Scope',
     categories: ['winamp', 'retro'],
     draw(fx, t) {
       const { ctx, width, height, runtime, highs, resample, rgba, clearBackground, pulse, clamp, TAU } = fx;

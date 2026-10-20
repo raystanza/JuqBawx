@@ -3,8 +3,8 @@
 
   JuqBawx.register({
     id: 'avs-laser-grid',
-    name: 'AVS Laser Grid',
-    label: 'AVS Laser Grid (Winamp-era)',
+    name: 'Laser Grid',
+    label: 'Laser Grid (retro)',
     categories: ['winamp'],
     tuning: { sensitivity: 1.02, glow: 1.08, trail: 1.05, beat: 1.12 },
     draw(fx, t) {

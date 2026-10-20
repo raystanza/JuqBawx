@@ -3,7 +3,7 @@
 
   JuqBawx.register({
     id: 'milkdrop-spiral-feedback',
-    name: 'MilkDrop Spiral Feedback',
+    name: 'Spiral Feedback',
     categories: ['milkdrop', 'shader'],
     tuning: { sensitivity: 1.08, glow: 1.2, trail: 1.5, beat: 1.32 },
     draw(fx, t) {

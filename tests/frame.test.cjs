@@ -49,7 +49,7 @@ test('auto-cycle waits for its interval, wraps within a category, and honors pac
   advance(5000);
   assert.equal(settings.visualizer, shaders[1].index);
 
-  window.livelyPropertyListener('presetPack', 5); // Winamp Classics overrides Shader Lab
+  window.livelyPropertyListener('presetPack', 5); // Classic Players overrides Shader Lab
   const winamp = registry.filter(entry => entry.categories.includes('winamp'));
   window.livelyPropertyListener('visualizer', winamp.at(-1).index);
   advance(5000);

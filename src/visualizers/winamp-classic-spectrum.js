@@ -3,7 +3,7 @@
 
   JuqBawx.register({
     id: 'winamp-classic-spectrum',
-    name: 'Winamp Classic Spectrum',
+    name: 'Classic Spectrum',
     categories: ['winamp', 'retro'],
     tuning: { sensitivity: 0.92, glow: 0.72, trail: 0.8, beat: 0.9 },
     draw(fx, t) {

@@ -3,7 +3,7 @@
 
   JuqBawx.register({
     id: 'milkdrop-fractal-flower',
-    name: 'MilkDrop Fractal Flower',
+    name: 'Fractal Flower',
     categories: ['milkdrop', 'shader'],
     tuning: { sensitivity: 1.06, glow: 1.24, trail: 1.38, beat: 1.28 },
     draw(fx, t) {

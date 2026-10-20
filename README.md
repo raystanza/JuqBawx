@@ -2,7 +2,7 @@
 
 A music visualizer for [Lively Wallpaper](https://github.com/rocksdanister/lively). It listens to
 whatever Windows is playing (YouTube Music, Spotify, a browser tab, a local player, a video) and
-paints your desktop with it. 36 visualizers, from faithful Winamp scopes to MilkDrop-style feedback
+paints your desktop with it. 36 visualizers, from faithful classic-player scopes to psychedelic feedback
 tunnels to fragment-shader fluid.
 
 ![JuqBawx](thumbnail.png)
@@ -26,11 +26,11 @@ can't shorten the list.
 | Category | Visualizers |
 | --- | --- |
 | Modern / Neon | Neon Spectrum, Mirrored Horizon, Radial Bloom, Particle Constellation, Aurora Wave, Polar Oscilloscope, Starlight Rings, Prism Scope, Ribbon Helix, Skyline Pulse, Orbiting Orbs, Galactic Equalizer |
-| Winamp Classics | Winamp Classic Spectrum, Winamp Classic Oscilloscope, AVS Laser Grid, Retro VU Towers, Dot Matrix Analyzer, CRT Scope Deluxe, Winamp Tri-Band Analyzer, Winamp Dot Scope, Cassette Deck |
-| MilkDrop Psychedelic | Plasma Tunnel, Kaleidoscope Bloom, Feedback Tunnel, MilkDrop Petals, MilkDrop Spiral Feedback, MilkDrop Fractal Flower |
-| Retro Hardware | Winamp Classic Spectrum, Winamp Classic Oscilloscope, Retro VU Towers, Analog Needle Deck, Dot Matrix Analyzer, CRT Scope Deluxe, Winamp Tri-Band Analyzer, Winamp Dot Scope, Cassette Deck |
+| Classic Players | Classic Spectrum, Classic Oscilloscope, Laser Grid, Retro VU Towers, Dot Matrix Analyzer, CRT Scope Deluxe, Tri-Band Analyzer, Dot Scope, Cassette Deck |
+| Psychedelic Feedback | Plasma Tunnel, Kaleidoscope Bloom, Feedback Tunnel, Feedback Petals, Spiral Feedback, Fractal Flower |
+| Retro Hardware | Classic Spectrum, Classic Oscilloscope, Retro VU Towers, Analog Needle Deck, Dot Matrix Analyzer, CRT Scope Deluxe, Tri-Band Analyzer, Dot Scope, Cassette Deck |
 | Ambient / Chill | Radial Bloom, Particle Constellation, Aurora Wave, Polar Oscilloscope, Starlight Rings, Ribbon Helix, Orbiting Orbs, Galactic Equalizer, Album Mosaic, Bioluminescent Tide, Now Playing Dossier |
-| Shader Lab | Plasma Tunnel, Feedback Tunnel, MilkDrop Petals, MilkDrop Spiral Feedback, MilkDrop Fractal Flower, Liquid Chrome |
+| Shader Lab | Plasma Tunnel, Feedback Tunnel, Feedback Petals, Spiral Feedback, Fractal Flower, Liquid Chrome |
 | Procedural Worlds | Radial Bloom, Starlight Rings, Kaleidoscope Bloom, Wireframe Reactor, Galactic Equalizer, Spectral Terrain, Polyhedral Bloom |
 | Album Atmospheres | Aurora Wave, Starlight Rings, Ribbon Helix, Orbiting Orbs, Album Mosaic, Bioluminescent Tide, Now Playing Dossier |
 | Interactive | Particle Constellation, Orbiting Orbs, Kaleidoscope Bloom, Liquid Chrome, Spectral Terrain, Album Mosaic, Gravity Garden, Polyhedral Bloom |
@@ -57,7 +57,7 @@ Everything lives in Lively's **Customise** panel.
 
 **Selection.** Category and sub-theme dropdowns, plus a preset pack. Five packs are style presets
 (Custom, Retro, Chill, Aggressive, Psychedelic); the other seven pin auto-cycle to one family —
-Winamp Classics, MilkDrop Psychedelic, Shader Lab, Procedural Worlds, Album Atmospheres, Ambient
+Classic Players, Psychedelic Feedback, Shader Lab, Procedural Worlds, Album Atmospheres, Ambient
 Rooms, and Interactive Playground.
 
 **Audio response.** Sensitivity, bass boost, beat pulse, and motion smoothing.

@@ -4,7 +4,7 @@
   JuqBawx.register({
     id: 'plasma-tunnel',
     name: 'Plasma Tunnel',
-    label: 'Plasma Tunnel (Winamp-era)',
+    label: 'Plasma Tunnel (retro)',
     categories: ['milkdrop', 'shader'],
     tuning: { sensitivity: 1.05, glow: 1.1, trail: 1.22, beat: 1.18 },
     draw(fx, t) {

@@ -3,7 +3,7 @@
 
   JuqBawx.register({
     id: 'winamp-tri-band-analyzer',
-    name: 'Winamp Tri-Band Analyzer',
+    name: 'Tri-Band Analyzer',
     categories: ['winamp', 'retro'],
     draw(fx, t) {
       const { ctx, width, height, runtime, audio, avg, rgba, clearBackground, clamp } = fx;
@@ -39,7 +39,7 @@
       });
       ctx.textAlign = 'start';
       ctx.fillStyle = 'rgba(160,200,172,.34)';
-      ctx.fillText('WINAMP TRI-BAND', margin, height * 0.16);
+      ctx.fillText('TRI-BAND', margin, height * 0.16);
     }
   });
 })();

@@ -3,7 +3,7 @@
 
   JuqBawx.register({
     id: 'milkdrop-petals',
-    name: 'MilkDrop Petals',
+    name: 'Feedback Petals',
     categories: ['milkdrop', 'shader'],
     tuning: { sensitivity: 1.08, glow: 1.22, trail: 1.42, beat: 1.3 },
     draw(fx, t) {

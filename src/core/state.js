@@ -9,8 +9,8 @@
   const CATEGORIES = [
     { id: 'all', label: 'All Visualizers' },
     { id: 'modern', label: 'Modern / Neon' },
-    { id: 'winamp', label: 'Winamp Classics' },
-    { id: 'milkdrop', label: 'MilkDrop Psychedelic' },
+    { id: 'winamp', label: 'Classic Players' },
+    { id: 'milkdrop', label: 'Psychedelic Feedback' },
     { id: 'retro', label: 'Retro Hardware' },
     { id: 'ambient', label: 'Ambient / Chill' },
     { id: 'shader', label: 'Shader Lab' },
